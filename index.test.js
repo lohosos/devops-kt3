@@ -1,7 +1,7 @@
 const request = require("supertest");
 const app = require("./index");
 describe("KT3 API", () => {
-  test("GET / returns KT3 App", async () => {
+  test("GET / returns BROKEN APP", async () => {
     const res = await request(app).get("/");
     expect(res.statusCode).toBe(200);
     expect(res.text).toBe("KT3 App");
